@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Portfólio Angelo</title>
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS CORRETO (style.css) -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="navbar">
+        <div class="logo">Mariana Moura</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+
+        <button class="hamburger" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <h1>Portfólio — Identidades Visuais</h1>
+        <p>Transformando ideias em marcas únicas</p>
+    </header>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="secao">
+        <h2>Sobre</h2>
+
+        <div class="sobre-img">
+            <img src="assets/foto-sobre.jpg" alt="Foto do Angelo">
+        </div>
+
+        <p>Sou estudante de Desing Gráfico com foco em Identidades
+            visual, desing de embalagens e Branding. Acredito q o desing vai além da estética, é uma forma de comunicar e 
+            conectar pessoas. Tenho um olhar atento aos detalhes e busco
+            sempre unir propósito e sensibilidae em cada criação.
+            </p>Fora o desing, encontro inspiração em minha fé caólica e 
+            nos meus hobbies, que alimentam meu olharartístico e sensível.
+        </p>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio" class="secao">
+        <h2>Portfólio</h2>
+
+        <div class="galeria">
+
+            <!-- Mary -->
+            <article class="card">
+                <div class="img-wrap">
+                    <img src="assets/mary-croche.png" alt="">
+                </div>
+                <div class="card-body">
+                    <h3 class="titulo-mary">Mary Crochê</h3>
+                </div>
+            </article>
+
+            <!-- Marianna -->
+            <article class="card">
+                <div class="img-wrap">
+                    <img src="assets/marianna-lemos.png" alt="">
+                </div>
+                <div class="card-body">
+                    <h3 class="titulo-marianna">Marianna Lemos</h3>
+                </div>
+            </article>
+
+            <!-- Lumen -->
+            <article class="card">
+                <div class="img-wrap">
+                    <img src="assets/lumen.png" alt="">
+                </div>
+                <div class="card-body">
+                    <h3 class="titulo-lumen">Lumen</h3>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="secao">
+        <h2>Contato</h2>
+        <p><a class="btn" href="mailto:seuemail@gmail.com">Enviar mensagem</a></p>
+    </section>
+
+    <footer>
+        <p>© 2025 • Waldemar Neto</p>
+        <p>        • Lívio Rocha</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
